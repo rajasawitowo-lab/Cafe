@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KedaiKopi - Tempat Cerita Dimulai</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        cafeBg: '#0B0B0B',
+                        cafeCard: '#121212',
+                        cafeAmber: '#FFB000',
+                        cafeCream: '#F5E6CA'
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Plus Jakarta Sans', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .glow-effect {
+            box-shadow: 0 0 20px rgba(255, 176, 0, 0.15);
+        }
+        .badge-glow {
+            box-shadow: 0 0 10px rgba(255, 176, 0, 0.3);
+        }
+    </style>
+</head>
+<body class="bg-cafeBg text-gray-200 font-sans antialiased selection:bg-cafeAmber selection:text-black">
+
+    <nav class="sticky top-0 z-50 backdrop-blur-md bg-cafeBg/80 border-b border-white/5 px-6 py-4">
+        <div class="max-w-6xl mx-auto flex justify-between items-center">
+            <div class="flex items-center gap-2">
+                <span class="text-cafeAmber text-xl font-bold tracking-wider font-display">☕ KedaiKopi</span>
+            </div>
+            <button id="menu-btn" class="text-gray-400 hover:text-white focus:outline-none md:hidden">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+            </button>
+            <div class="hidden md:flex gap-6 text-sm font-medium text-gray-400">
+                <a href="#hero" class="hover:text-cafeAmber transition">Home</a>
+                <a href="#gallery" class="hover:text-cafeAmber transition">Gallery</a>
+                <a href="#menu" class="hover:text-cafeAmber transition">Menu</a>
+                <a href="#contact" class="hover:text-cafeAmber transition">Contact</a>
+            </div>
+        </div>
+        <div id="mobile-menu" class="hidden flex flex-col gap-4 mt-4 px-2 py-3 bg-cafeCard rounded-xl border border-white/5 md:hidden">
+            <a href="#hero" class="text-gray-300 hover:text-cafeAmber px-2 py-1">Home</a>
+            <a href="#gallery" class="text-gray-300 hover:text-cafeAmber px-2 py-1">Gallery</a>
+            <a href="#menu" class="text-gray-300 hover:text-cafeAmber px-2 py-1">Menu</a>
+            <a href="#contact" class="text-gray-300 hover:text-cafeAmber px-2 py-1">Contact</a>
+        </div>
+    </nav>
+
+    <section id="hero" class="relative min-h-[80vh] flex flex-col justify-center items-center text-center px-6 py-20 bg-[radial-gradient(ellipse_at_top,_var(--tw-gradient-stops))] from-cafeAmber/10 via-transparent to-transparent">
+        <div class="max-w-3xl mx-auto space-y-6">
+            <h1 class="text-4xl md:text-6xl font-extrabold tracking-tight font-display text-white leading-tight">
+                Bukan Sekadar Ngopi, <br><span class="text-transparent bg-clip-text bg-gradient-to-r from-cafeAmber to-yellow-500">Ini Tempat Cerita Dimulai.</span>
+            </h1>
+            <p class="text-gray-400 text-base md:text-lg max-w-2xl mx-auto leading-relaxed">
+                Temukan kopi favoritmu, suasana yang nyaman, dan sudut estetik yang siap menemani obrolan panjang bersama teman-teman.
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4 pt-4">
+                <a href="#menu" class="px-8 py-3.5 bg-cafeAmber text-black font-semibold rounded-xl hover:bg-yellow-500 transition text-center shadow-lg shadow-cafeAmber/20 glow-effect">☕ Lihat Menu</a>
+                <a href="#contact" class="px-8 py-3.5 bg-transparent border border-white/10 text-white font-semibold rounded-xl hover:bg-white/5 transition text-center">📍 Kunjungi Kami</a>
+            </div>
+        </div>
+        <div class="absolute bottom-8 animate-bounce text-gray-600 text-sm hidden sm:block">
+            Senggol ke bawah untuk melihat ↓
+        </div>
+    </section>
+
+    <section id="gallery" class="max-w-6xl mx-auto px-6 py-16 border-t border-white/5">
+        <div class="text-center space-y-2 mb-12">
+            <span class="text-xs font-semibold tracking-widest text-cafeAmber uppercase bg-cafeAmber/10 px-3 py-1 rounded-full badge-glow">Our Space</span>
+            <h2 class="text-2xl md:text-3xl font-bold font-display text-white">Good Coffee. Good Vibes. Good Memories.</h2>
+        </div>
+        
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4 auto-rows-[200px]">
+            <div class="md:col-span-2 md:row-span-2 rounded-2xl overflow-hidden relative group border border-white/5">
+                <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?q=80&w=800" alt="Cafe Interior" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent p-6 flex flex-col justify-end">
+                    <p class="text-sm text-cafeAmber font-medium">Sudut Estetik</p>
+                    <h3 class="text-lg font-bold text-white">Nyaman Buat Nugas & Deep Talk</h3>
+                </div>
+            </div>
+            <div class="rounded-2xl overflow-hidden relative group border border-white/5">
+                <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?q=80&w=500" alt="Coffee Pouring" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+            </div>
+            <div class="rounded-2xl overflow-hidden relative group border border-white/5">
+                <img src="https://images.unsplash.com/photo-1511920170033-f8396924c348?q=80&w=500" alt="Coffee Cup" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+            </div>
+            <div class="md:col-span-3 rounded-2xl overflow-hidden relative group h-[150px] border border-white/5">
+                <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=80&w=1000" alt="Cafe Ambience" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                <div class="absolute inset-0 bg-black/40 flex items-center justify-center">
+                    <span class="px-4 py-2 bg-black/60 backdrop-blur-md rounded-full text-xs text-cafeCream font-medium tracking-wide">✨ Setiap Sudut Punya Cerita</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="menu" class="max-w-4xl mx-auto px-6 py-16 border-t border-white/5">
+        <div class="text-center space-y-4 mb-10">
+            <h2 class="text-3xl font-bold font-display text-white">Our Menu</h2>
+            <p class="text-gray-400 text-sm">Crafted with love, served with warmth.</p>
+            
+            <div class="inline-flex bg-cafeCard p-1 rounded-xl border border-white/5 mt-4">
+                <button id="tab-drinks" onclick="switchTab('drinks')" class="px-6 py-2 rounded-lg font-medium text-sm transition bg-cafeAmber text-black shadow">☕ Drinks</button>
+                <button id="tab-food" onclick="switchTab('food')" class="px-6 py-2 rounded-lg font-medium text-sm transition text-gray-400 hover:text-white">🍳 Food</button>
+            </div>
+        </div>
+
+        <div id="panel-drinks" class="grid grid-cols-1 md:grid-cols-2 gap-4">
+            <div class="bg-cafeCard border border-white/5 p-5 rounded-2xl hover:border-cafeAmber/20 transition group">
+                <div class="flex justify-between items-start mb-2">
+                    <h3 class="font-bold text-white group-hover:text-cafeAmber transition">Es Kopi Susu Gula Aren</h3>
+                    <span class="px-2 py-0.5 bg-orange-500/10 text-orange-400 text-[10px] font-bold rounded-md uppercase tracking-wider badge-glow">🔥 Best Seller</span>
+                </div>
+                <p class="text-xs text-gray-400 mb-4">Espresso, susu segar, dan gula aren asli pilihan.</p>
+                <span class="text-cafeAmber font-bold font-display text-sm">Rp 25.000</span>
+            </div>
+            <div class="bg-cafeCard border border-white/5 p-5 rounded-2xl hover:border-cafeAmber/20 transition group">
+                <div class="flex justify-between items-start mb-2">
+                    <h3 class="font-bold text-white group-hover:text-cafeAmber transition">Matcha Latte</h3>
+                    <span class="px-2 py-0.5 bg-cafeAmber/10 text-cafeAmber text-[10px] font-bold rounded-md uppercase tracking-wider badge-glow">⭐ Favorit</span>
+                </div>
+                <p class="text-xs text-gray-400 mb-4">Matcha premium Uji Jepang dengan susu oat creamy.</p>
+                <span class="text-cafeAmber font-bold font-display text-sm">Rp 28.000</span>
+            </div>
+            <div class="bg-cafeCard border border-white/5 p-5 rounded-2xl hover:border-cafeAmber/20 transition group">
+                <h3 class="font-bold text-white mb-2 group-hover:text-cafeAmber transition">V60 Pour Over</h3>
+                <p class="text-xs text-gray-400 mb-4">Single origin Ethiopia, fruity & floral notes.</p>
+                <span class="text-cafeAmber font-bold font-display text-sm">Rp 30.000</span>
+            </div>
+            <div class="bg-cafeCard border border-white/5 p-5 rounded-2xl hover:border-cafeAmber/20 transition group">
+                <h3 class="font-bold text-white mb-2 group-hover:text-cafeAmber transition">Caramel Macchiato</h3>
+                <p class="text-xs text-gray-400 mb-4">Espresso double shot, vanilla, dan caramel drizzle.</p>
+                <span class="text-cafeAmber font-bold font-display text-sm">Rp 27.000</span>
+            </div>
+            <div class="bg-cafeCard border border-white/5 p-5 rounded-2xl hover:border-cafeAmber/20 transition group">
+                <div class="flex justify-between items-start mb-2">
+                    <h3 class="font-bold text-white group-hover:text-cafeAmber transition">Chocolate Mocha</h3>
+                    <span class="px-2 py-0.5 bg-orange-500/10 text-orange-400 text-[10px] font-bold rounded-md uppercase tracking-wider badge-glow">🔥 Best Seller</span>
+                </div>
+                <p class="text-xs text-gray-400 mb-4">Dark chocolate Belgia bertemu espresso pilihan.</p>
+                <span class="text-cafeAmber font-bold font-display text-sm">Rp 29.000</span>
+            </div>
+            <div class="bg-cafeCard border border-white/5 p-5 rounded-2xl hover:border-cafeAmber/20 transition group">
+                <h3 class="font-bold text-white mb-2 group-hover:text-cafeAmber transition">Lemon Tea Sparkling</h3>
+                <p class="text-xs text-gray-400 mb-4">Teh hijau, lemon segar, dan soda sparkling.</p>
+                <span class="text-cafeAmber font-bold font-display text-sm">Rp 22.000</span>
+            </div>
+        </div>
+
+        <div id="panel-food" class="grid grid-cols-1 md:grid-cols-2 gap-4 hidden">
+            <div class="bg-cafeCard border border-white/5 p-5 rounded-2xl hover:border-cafeAmber/20 transition group">
+                <div class="flex justify-between items-start mb-2">
+                    <h3 class="font-bold text-white group-hover:text-cafeAmber transition">Croissant Cokelat</h3>
+                    <span class="px-2 py-0.5 bg-cafeAmber/10 text-cafeAmber text-[10px] font-bold rounded-md uppercase tracking-wider badge-glow">⭐ Favorit</span>
+                </div>
+                <p class="text-xs text-gray-400 mb-4">Pastry renyah khas Prancis dengan isian lelehan cokelat premium.</p>
+                <span class="text-cafeAmber font-bold font-display text-sm">Rp 22.000</span>
+            </div>
+            <div class="bg-cafeCard border border-white/5 p-5 rounded-2xl hover:border-cafeAmber/20 transition group">
+                <h3 class="font-bold text-white mb-2 group-hover:text-cafeAmber transition">Platter Kentang & Sosis</h3>
+                <p class="text-xs text-gray-400 mb-4">Camilan pas untuk rame-rame, disajikan dengan saus keju.</p>
+                <span class="text-cafeAmber font-bold font-display text-sm">Rp 25.000</span>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="max-w-4xl mx-auto px-6 py-16 border-t border-white/5 mb-10">
+        <div class="text-center space-y-2 mb-12">
+            <h2 class="text-3xl font-bold font-display text-white">Come Visit Us</h2>
+            <p class="text-gray-400 text-sm">Kami selalu senang bertemu teman baru.</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-10">
+            <div class="bg-cafeCard border border-white/5 p-6 rounded-2xl flex items-start gap-4">
+                <div class="p-3 bg-cafeAmber/10 rounded-xl text-cafeAmber">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+                </div>
+                <div>
+                    <h4 class="font-bold text-white mb-1">LOKASI</h4>
+                    <p class="text-xs text-gray-400 leading-relaxed">Jl. Sudirman No. 42, Blok M, Jakarta Selatan, 12190</p>
+                </div>
+            </div>
+
+            <div class="bg-cafeCard border border-white/5 p-6 rounded-2xl flex items-start gap-4">
+                <div class="p-3 bg-cafeAmber/10 rounded-xl text-cafeAmber">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                </div>
+                <div>
+                    <h4 class="font-bold text-white mb-1">JAM OPERASIONAL</h4>
+                    <p class="text-xs text-gray-400 leading-relaxed">Senin - Jumat: 08.00 - 22.00 <br> Sabtu - Minggu: 09.00 - 23.00</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="text-center">
+            <a href="https://wa.me/6281234567890?text=Halo%20KedaiKopi,%20saya%20mau%20booking%20tempat%20untuk%20malam%20ini" target="_blank" class="block w-full sm:inline-block sm:w-auto px-10 py-4 bg-[#25D366] text-black font-bold rounded-2xl hover:bg-[#20ba56] transition shadow-lg shadow-green-500/10">
+                Hubungi via WhatsApp untuk Reservasi
+            </a>
+        </div>
+    </section>
+
+    <footer class="border-t border-white/5 py-8 text-center text-xs text-gray-600">
+        <p>&copy; 2026 KedaiKopi. All Rights Reserved. Built with high-efficiency AI strategy.</p>
+    </footer>
+
+    <script>
+        // Tab Switcher Logic
+        function switchTab(type) {
+            const btnDrinks = document.getElementById('tab-drinks');
+            const btnFood = document.getElementById('tab-food');
+            const panelDrinks = document.getElementById('panel-drinks');
+            const panelFood = document.getElementById('panel-food');
+
+            if (type === 'drinks') {
+                // Button styles
+                btnDrinks.className = 'px-6 py-2 rounded-lg font-medium text-sm transition bg-cafeAmber text-black shadow';
+                btnFood.className = 'px-6 py-2 rounded-lg font-medium text-sm transition text-gray-400 hover:text-white';
+                // Panels visibility
+                panelDrinks.classList.remove('hidden');
+                panelFood.classList.add('hidden');
+            } else {
+                // Button styles
+                btnFood.className = 'px-6 py-2 rounded-lg font-medium text-sm transition bg-cafeAmber text-black shadow';
+                btnDrinks.className = 'px-6 py-2 rounded-lg font-medium text-sm transition text-gray-400 hover:text-white';
+                // Panels visibility
+                panelFood.classList.remove('hidden');
+                panelDrinks.classList.add('hidden');
+            }
+        }
+
+        // Mobile Responsive Menu Toggle
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+    </script>
+</body>
+</html>
